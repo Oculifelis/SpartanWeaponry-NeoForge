@@ -26,8 +26,6 @@ public class ModCapabilities {
         List<Item> quiverItems = BuiltInRegistries.ITEM.stream().filter(item -> item instanceof QuiverBaseItem).toList();
         if (!quiverItems.isEmpty()) {
             ev.registerItem(QUIVER_ITEM_CAPABILITY, (stack, context) -> new QuiverItemStackHandler(stack, ((QuiverBaseItem) stack.getItem()).getAmmoSlots()), quiverItems.toArray(Item[]::new));
-
-            // Curios capability bridge is temporarily disabled in 26.1 migration.
         }
     }
 }
