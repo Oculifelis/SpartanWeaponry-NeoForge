@@ -1,30 +1,28 @@
 package org.xiyu.spartanweaponryunofficial.capability;
 
-// TODO: Curios API not available for 26.1 yet - stub out
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.item.ItemStack;
 import net.neoforged.fml.ModList;
+import org.xiyu.spartanweaponryunofficial.compat.curios.CuriosCompat;
+import org.xiyu.spartanweaponryunofficial.item.QuiverBaseItem;
 
+/**
+ * Curios is optional. Nothing in this class touches the Curios API directly, so it is safe to load
+ * without Curios installed. Every Curios call goes through {@link CuriosCompat}, which is only
+ * reached when {@link #LOADED} is true.
+ */
 public final class CuriosHelper {
-    public static final boolean LOADED = false; // ModList.get().isLoaded("curios");
+    public static final String MOD_ID = "curios";
+    public static final boolean LOADED = ModList.get() != null && ModList.get().isLoaded(MOD_ID);
 
-    /* Curios integration commented out until Curios is available for 26.1
-    import net.minecraft.world.item.Item;
-    import net.neoforged.bus.api.SubscribeEvent;
-    import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
-    import org.xiyu.spartanweaponryunofficial.client.model.CurioRenderer;
-    import org.xiyu.spartanweaponryunofficial.item.QuiverBaseItem;
-    import top.theillusivec4.curios.api.CuriosCapability;
+    private CuriosHelper() {}
 
-    public static final class Common {
-        public static void registerCapabilities(RegisterCapabilitiesEvent ev, List<Item> quiverItems) {
-            ev.registerItem(CuriosCapability.ITEM, (stack, context) -> new CurioHandler((QuiverBaseItem) stack.getItem(), stack), quiverItems.toArray(Item[]::new));
-        }
+    /**
+     * @return the first quiver worn in a Curios slot, or {@link ItemStack#EMPTY} when there is none or Curios is absent
+     */
+    public static ItemStack findQuiverCurio(LivingEntity entity) {
+        if (!LOADED || entity == null)
+            return ItemStack.EMPTY;
+        return CuriosCompat.findFirstCurio(entity, stack -> stack.getItem() instanceof QuiverBaseItem);
     }
-
-    public static final class Client {
-        @SubscribeEvent
-        public static void registerReloadListener(RegisterClientReloadListenersEvent ev) {
-            ev.registerReloadListener(CurioRenderer.INSTANCE);
-        }
-    }
-    */
 }

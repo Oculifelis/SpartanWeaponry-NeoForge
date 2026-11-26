@@ -5,17 +5,12 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ProjectileWeaponItem;
 import org.xiyu.spartanweaponryunofficial.api.tags.ModItemTags;
-// TODO: Curios API not available for 26.1 yet
-// import org.xiyu.spartanweaponryunofficial.capability.CuriosHelper;
+import org.xiyu.spartanweaponryunofficial.capability.CuriosHelper;
 import org.xiyu.spartanweaponryunofficial.item.HeavyCrossbowItem;
 import org.xiyu.spartanweaponryunofficial.item.QuiverBaseItem;
-// import top.theillusivec4.curios.api.CuriosApi;
-// import top.theillusivec4.curios.api.SlotResult;
-// import top.theillusivec4.curios.api.type.capability.ICuriosItemHandler;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Optional;
 import java.util.function.Predicate;
 
 public class QuiverHelper {
@@ -68,14 +63,9 @@ public class QuiverHelper {
 
     public static ItemStack findFirstOfType(Player player, IQuiverInfo info) {
         // Find a quiver, if possible.
-        // TODO: Curios slot support disabled for 26.1
-        /*
-        if (CuriosHelper.LOADED) {
-            Optional<SlotResult> opt = getQuiverCurio(player);
-            if (opt.isPresent() && info.isQuiver(opt.get().stack()))
-                return opt.get().stack();
-        }
-        */
+        ItemStack curio = getQuiverCurio(player);
+        if (!curio.isEmpty() && info.isQuiver(curio))
+            return curio;
         // ... or via the hotbar
         for (int i = 0; i < 9; i++) {
             ItemStack stack = player.getInventory().getItem(i);
@@ -94,13 +84,9 @@ public class QuiverHelper {
         List<ItemStack> result = new ArrayList<>();
 
         // Find a quiver, if possible.
-        // TODO: Curios back slot support disabled for 26.1
-        /*
-        if (CuriosHelper.LOADED) {
-            Optional<SlotResult> opt = getQuiverCurio(player);
-            opt.ifPresent(slotResult -> result.add(slotResult.stack()));
-        }
-        */
+        ItemStack curio = getQuiverCurio(player);
+        if (!curio.isEmpty())
+            result.add(curio);
         // ... or via the hotbar
         for (int i = 0; i < 9; i++) {
             ItemStack stack = player.getInventory().getItem(i);
@@ -116,14 +102,9 @@ public class QuiverHelper {
      */
     public static ItemStack findFirstQuiver(Player player) {
         // Find a quiver, if possible.
-        // TODO: Curios back slot support disabled for 26.1
-        /*
-        if (CuriosHelper.LOADED) {
-            Optional<SlotResult> opt = getQuiverCurio(player);
-            if (opt.isPresent())
-                return opt.get().stack();
-        }
-        */
+        ItemStack curio = getQuiverCurio(player);
+        if (!curio.isEmpty())
+            return curio;
         // ... or via the hotbar
         for (int i = 0; i < 9; i++) {
             ItemStack stack = player.getInventory().getItem(i);
@@ -134,10 +115,10 @@ public class QuiverHelper {
         return ItemStack.EMPTY;
     }
 
-    /* TODO: Curios API not available for 26.1 yet
-    public static Optional<SlotResult> getQuiverCurio(Player player) {
-        Optional<ICuriosItemHandler> handler = CuriosApi.getCuriosInventory(player);
-        return handler.isPresent() ? handler.orElseThrow().findFirstCurio((stack) -> stack.getItem() instanceof QuiverBaseItem) : Optional.empty();
+    /**
+     * @return the quiver worn in a Curios slot, or {@link ItemStack#EMPTY} when there is none or Curios is not installed
+     */
+    public static ItemStack getQuiverCurio(Player player) {
+        return CuriosHelper.findQuiverCurio(player);
     }
-    */
 }
