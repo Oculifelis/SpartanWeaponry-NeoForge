@@ -11,9 +11,7 @@ import org.xiyu.spartanweaponryunofficial.capability.QuiverItemStackHandler;
 import org.xiyu.spartanweaponryunofficial.init.ModCapabilities;
 import org.xiyu.spartanweaponryunofficial.item.QuiverBaseItem;
 import org.xiyu.spartanweaponryunofficial.util.Defaults;
-// TODO: Curios API not available for 26.1 yet
-// import top.theillusivec4.curios.api.CuriosApi;
-// import top.theillusivec4.curios.api.SlotResult;
+import org.xiyu.spartanweaponryunofficial.capability.CuriosHelper;
 
 import java.util.Optional;
 import java.util.function.Predicate;
@@ -156,14 +154,7 @@ public abstract class QuiverBaseMenu extends AbstractContainerMenu {
                 quiverStack = inventory.getItem(slot);
                 break;
             case CURIO:
-                // TODO: Curios API not available for 26.1 yet
-                /*
-                Optional<SlotResult> opt = CuriosApi.getCuriosInventory(inventory.player)
-                        .flatMap(handler -> handler.findFirstCurio((stack) -> stack.getItem() instanceof QuiverBaseItem));
-                if (opt.isPresent()) {
-                    quiverStack = opt.get().stack();
-                }
-                */
+                quiverStack = CuriosHelper.findQuiverCurio(inventory.player);
                 break;
             case MAIN_HAND:
                 quiverStack = inventory.player.getMainHandItem();

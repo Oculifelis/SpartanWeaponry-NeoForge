@@ -11,15 +11,9 @@ import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
 import org.jetbrains.annotations.NotNull;
 import org.xiyu.spartanweaponryunofficial.ModSpartanWeaponry;
-// TODO: Curios API not available for 26.1 yet
-// import org.xiyu.spartanweaponryunofficial.capability.CuriosHelper;
 import org.xiyu.spartanweaponryunofficial.item.QuiverBaseItem;
 import org.xiyu.spartanweaponryunofficial.util.QuiverHelper;
 import org.xiyu.spartanweaponryunofficial.util.QuiverHelper.IQuiverInfo;
-// TODO: Curios API not available for 26.1 yet
-// import top.theillusivec4.curios.api.SlotResult;
-
-// import java.util.Optional;
 
 public record QuiverAccessPacket() implements CustomPacketPayload {
     public static final Type<QuiverAccessPacket> TYPE = new Type<>(Identifier.fromNamespaceAndPath(ModSpartanWeaponry.ID, "quiver_access"));
@@ -48,18 +42,13 @@ public record QuiverAccessPacket() implements CustomPacketPayload {
             for (IQuiverInfo info : QuiverHelper.info) {
                 if (info.isWeapon(player.getMainHandItem())) {
                     // Find a quiver, if possible.
-                    // TODO: Curios slot support disabled for 26.1
-                    /*
-                    if (quiver.isEmpty() && CuriosHelper.LOADED) {
-                        Optional<SlotResult> opt = QuiverHelper.getQuiverCurio(player);
-                        if (opt.isPresent() && info.isQuiver(opt.get().stack())) {
-                            quiver = opt.get().stack();
-                            quiverItem = (QuiverBaseItem) quiver.getItem();
-                            slotType = QuiverBaseItem.SlotType.CURIO;
-                            break;
-                        }
+                    ItemStack curio = QuiverHelper.getQuiverCurio(player);
+                    if (!curio.isEmpty() && info.isQuiver(curio)) {
+                        quiver = curio;
+                        quiverItem = (QuiverBaseItem) quiver.getItem();
+                        slotType = QuiverBaseItem.SlotType.CURIO;
+                        break;
                     }
-                    */
                     // ... or via the hotbar
                     for (int i = 0; i < 9; i++) {
                         ItemStack stack = player.getInventory().getItem(i);
@@ -76,17 +65,14 @@ public record QuiverAccessPacket() implements CustomPacketPayload {
             }
 
             // Otherwise, Find a quiver, if possible.
-            // TODO: Curios slot support disabled for 26.1
-            /*
-            if (quiver.isEmpty() && CuriosHelper.LOADED) {
-                Optional<SlotResult> opt = QuiverHelper.getQuiverCurio(player);
-                if (opt.isPresent()) {
-                    quiver = opt.get().stack();
+            if (quiver.isEmpty()) {
+                ItemStack curio = QuiverHelper.getQuiverCurio(player);
+                if (!curio.isEmpty()) {
+                    quiver = curio;
                     quiverItem = (QuiverBaseItem) quiver.getItem();
                     slotType = QuiverBaseItem.SlotType.CURIO;
                 }
             }
-            */
             if (quiver.isEmpty() || quiverItem == null) {
                 // ... or via the hotbar
                 for (int i = 0; i < 9; i++) {
