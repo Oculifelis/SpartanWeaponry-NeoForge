@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.9] - 26.x
+
+- Added Thaumaturge aspects for every weapon
+- Added Curios back slot support
+- Fixed the game crashing on load because of the aluminum ingot tag
+
+---
+
 ## [1.0.8] - 26.1.2
 
 - Changed to Minecraft 26.1.2 and NeoForge 26.1.2.122
