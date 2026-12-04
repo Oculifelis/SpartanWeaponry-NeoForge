@@ -317,14 +317,15 @@ public class ThrowingWeaponItem extends Item implements IWeaponTraitContainer<Th
 
                 if (player.getAbilities().instabuild)
                     thrown.pickup = AbstractArrow.Pickup.CREATIVE_ONLY;
-                else if (thrown.isValidThrowingWeapon()) {
+                if (!levelIn.addFreshEntity(thrown)) return false;
+
+                if (!player.getAbilities().instabuild && thrown.isValidThrowingWeapon()) {
                     // Use ammo system - increment ammo used counter
                     ItemStackDataHelper.updateTag(stack, tag -> tag.putInt(NBT_AMMO_USED, tag.getIntOr(NBT_AMMO_USED, 0) + 1));
                 }
 
                 stack.setDamageValue(0);
                 levelIn.playSound(null, player.getX(), player.getY(), player.getZ(), this.getThrowingSound(), SoundSource.PLAYERS, 0.5F, 0.4F / (levelIn.getRandom().nextFloat() * 0.4F + 0.8F));
-                levelIn.addFreshEntity(thrown);
 
                 player.awardStat(Stats.ITEM_USED.get(this));
             }
