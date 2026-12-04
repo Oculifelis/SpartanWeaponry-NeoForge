@@ -142,24 +142,20 @@ public class LongbowItem extends BowItem implements IReloadable {
                         if (EnchantmentHelper.getItemEnchantmentLevel(registryAccess.lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.FLAME), stack) > 0)
                             entityarrow.igniteForSeconds(100.0F);
 
-                        EquipmentSlot breakSlot = player.getUsedItemHand() == InteractionHand.MAIN_HAND ? EquipmentSlot.MAINHAND : EquipmentSlot.OFFHAND;
-                        stack.hurtAndBreak(1, player, breakSlot);
-
                         if (flag1 || player.getAbilities().instabuild && (itemstack.getItem() == Items.SPECTRAL_ARROW || itemstack.getItem() == Items.TIPPED_ARROW))
                             entityarrow.pickup = AbstractArrow.Pickup.CREATIVE_ONLY;
 
-                        level.addFreshEntity(entityarrow);
+                        if (!level.addFreshEntity(entityarrow)) return false;
+                        EquipmentSlot breakSlot = player.getUsedItemHand() == InteractionHand.MAIN_HAND ? EquipmentSlot.MAINHAND : EquipmentSlot.OFFHAND;
+                        stack.hurtAndBreak(1, player, breakSlot);
+                        level.playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ARROW_SHOOT, SoundSource.NEUTRAL, 1.0F, 1.0F / (level.getRandom().nextFloat() * 0.4f + 1.2f) + f * 0.5f);
+
+                        if (!flag1) {
+                            itemstack.shrink(1);
+                            if (itemstack.isEmpty()) player.getInventory().removeItem(itemstack);
+                        }
+                        player.awardStat(Stats.ITEM_USED.get(this));
                     }
-
-                    level.playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ARROW_SHOOT, SoundSource.NEUTRAL, 1.0F, 1.0F / (level.getRandom().nextFloat() * 0.4f + 1.2f) + f * 0.5f);
-
-                    if (!flag1) {
-                        itemstack.shrink(1);
-                        if (itemstack.isEmpty())
-                            player.getInventory().removeItem(itemstack);
-                    }
-
-                    player.awardStat(Stats.ITEM_USED.get(this));
                 }
             }
         }
