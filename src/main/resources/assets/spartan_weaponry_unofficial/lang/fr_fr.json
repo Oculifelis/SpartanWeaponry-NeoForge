@@ -1,18 +1,14 @@
 {
-	// Item Groups (Creative Tabs)
 	"itemGroup.spartan_weaponry_unofficial.basic": "Spartan Weaponry : Matériaux Vanilla",
 	"itemGroup.spartan_weaponry_unofficial.modded": "Spartan Weaponry : Matériaux Moddée",
 	"itemGroup.spartan_weaponry_unofficial.arrows_bolts": "Spartan Weaponry : Flèches et Carreaux",
 
-	// Items
 	
-	// Handles/Poles
 	"item.spartan_weaponry_unofficial.handle": "Poignée",
 	"item.spartan_weaponry_unofficial.pole": "Pole",
 	"item.spartan_weaponry_unofficial.explosive_charge": "Charge explosive",
 	"item.spartan_weaponry_unofficial.greaseball": "Boule de graise",
 
-  	// Scythes
 	"item.spartan_weaponry_unofficial.wooden_scythe": "Faux en bois",
 	"item.spartan_weaponry_unofficial.stone_scythe": "Faux en pierre",
 	"item.spartan_weaponry_unofficial.copper_scythe": "Faux en cuivre",
@@ -34,7 +30,6 @@
 	"item.spartan_weaponry_unofficial.custom_scythe": "Faux en %s",
 
   
-	// Daggers
 	"item.spartan_weaponry_unofficial.dagger_wood": "Dague en bois",
 	"item.spartan_weaponry_unofficial.stone_dagger": "Dague en pierre",
 	"item.spartan_weaponry_unofficial.iron_dagger": "Dague en fer",
@@ -52,7 +47,6 @@
 	"item.spartan_weaponry_unofficial.nickel_dagger": "Dague en nickel",
 	"item.spartan_weaponry_unofficial.lead_dagger": "Dague en plomb",
 	
-	// Longswords
 	"item.spartan_weaponry_unofficial.longsword_wood": "Épée longue en bois",
 	"item.spartan_weaponry_unofficial.stone_longsword": "Épée longue en pierre",
 	"item.spartan_weaponry_unofficial.iron_longsword": "Épée longue en fer",
@@ -70,7 +64,6 @@
 	"item.spartan_weaponry_unofficial.nickel_longsword": "Épée longue en nickel",
 	"item.spartan_weaponry_unofficial.lead_longsword": "Épée longue en plomb",
 	
-	// Katanas
 	"item.spartan_weaponry_unofficial.katana_wood": "Katana en bois",
 	"item.spartan_weaponry_unofficial.stone_katana": "Katana en pierre",
 	"item.spartan_weaponry_unofficial.iron_katana": "Katana en fer",
@@ -88,7 +81,6 @@
 	"item.spartan_weaponry_unofficial.nickel_katana": "Katana en nickel",
 	"item.spartan_weaponry_unofficial.lead_katana": "Katana en plomb",
 	
-	// Sabers
 	"item.spartan_weaponry_unofficial.saber_wood": "Sabre en bois",
 	"item.spartan_weaponry_unofficial.stone_saber": "Sabre en pierre",
 	"item.spartan_weaponry_unofficial.iron_saber": "Sabre en fer",
@@ -106,7 +98,6 @@
 	"item.spartan_weaponry_unofficial.nickel_saber": "Sabre en nickel",
 	"item.spartan_weaponry_unofficial.lead_saber": "Sabre en plomb",
 	
-	// Rapiers
 	"item.spartan_weaponry_unofficial.rapier_wood": "Rapier en bois",
 	"item.spartan_weaponry_unofficial.stone_rapier": "Rapier en pierre",
 	"item.spartan_weaponry_unofficial.iron_rapier": "Rapier en fer",
@@ -124,7 +115,6 @@
 	"item.spartan_weaponry_unofficial.nickel_rapier": "Rapier en nickel",
 	"item.spartan_weaponry_unofficial.lead_rapier": "Rapier en plomb",
 	
-	// Greatswords
 	"item.spartan_weaponry_unofficial.greatsword_wood": "Espadon en bois",
 	"item.spartan_weaponry_unofficial.stone_greatsword": "Espadon en pierre",
 	"item.spartan_weaponry_unofficial.iron_greatsword": "Espadon en fer",
@@ -142,15 +132,12 @@
 	"item.spartan_weaponry_unofficial.nickel_greatsword": "Espadon en nickel",
 	"item.spartan_weaponry_unofficial.lead_greatsword": "Espadon en plomb",
 	
-	// Cestus
 	"item.spartan_weaponry_unofficial.cestus": "Caestus",
 	"item.spartan_weaponry_unofficial.cestus_studded": "Caestus clouté",
 	
-	// Clubs
 	"item.spartan_weaponry_unofficial.club_wood": "Club en bois",
 	"item.spartan_weaponry_unofficial.club_studded": "Club clouté",
 	
-	// Battle Hammers
 	"item.spartan_weaponry_unofficial.hammer_wood": "Marteau de combat en bois",
 	"item.spartan_weaponry_unofficial.hammer_stone": "Marteau de combat en pierre",
 	"item.spartan_weaponry_unofficial.hammer_iron": "Marteau de combat en fer",
@@ -168,7 +155,6 @@
 	"item.spartan_weaponry_unofficial.hammer_nickel": "Marteau de combat en nickel",
 	"item.spartan_weaponry_unofficial.hammer_lead": "Marteau de combat en plomb",
 	
-	// Warhammers
 	"item.spartan_weaponry_unofficial.warhammer_wood": "Marteau de guerre en bois",
 	"item.spartan_weaponry_unofficial.stone_warhammer": "Marteau de guerre en pierre",
 	"item.spartan_weaponry_unofficial.iron_warhammer": "Marteau de guerre en fer",
@@ -186,7 +172,6 @@
 	"item.spartan_weaponry_unofficial.nickel_warhammer": "Marteau de guerre en nickel",
 	"item.spartan_weaponry_unofficial.lead_warhammer": "Marteau de guerre en plomb",
 	
-	// Spears
 	"item.spartan_weaponry_unofficial.spear_wood": "Lance en bois",
 	"item.spartan_weaponry_unofficial.stone_spear": "Lance en pierre",
 	"item.spartan_weaponry_unofficial.iron_spear": "Lance en fer",
@@ -204,7 +189,6 @@
 	"item.spartan_weaponry_unofficial.nickel_spear": "Lance en nickel",
 	"item.spartan_weaponry_unofficial.lead_spear": "Lance en plomb",
 	
-	// Halberds
 	"item.spartan_weaponry_unofficial.halberd_wood": "Hallebarde en bois",
 	"item.spartan_weaponry_unofficial.stone_halberd": "Hallebarde en pierre",
 	"item.spartan_weaponry_unofficial.iron_halberd": "Hallebarde en fer",
@@ -222,7 +206,6 @@
 	"item.spartan_weaponry_unofficial.nickel_halberd": "Hallebarde en nickel",
 	"item.spartan_weaponry_unofficial.lead_halberd": "Hallebarde en plomb",
 	
-	// Pikes
 	"item.spartan_weaponry_unofficial.pike_wood": "Pique en bois",
 	"item.spartan_weaponry_unofficial.stone_pike": "Pique en pierre",
 	"item.spartan_weaponry_unofficial.iron_pike": "Pique en fer",
@@ -240,7 +223,6 @@
 	"item.spartan_weaponry_unofficial.nickel_pike": "Pique en nickel",
 	"item.spartan_weaponry_unofficial.lead_pike": "Pique en plomb",
 	
-	// Lances
 	"item.spartan_weaponry_unofficial.lance_wood": "Lance en bois",
 	"item.spartan_weaponry_unofficial.stone_lance": "Lance en pierre",
 	"item.spartan_weaponry_unofficial.iron_lance": "Lance en fer",
@@ -258,7 +240,6 @@
 	"item.spartan_weaponry_unofficial.nickel_lance": "Lance en nickel",
 	"item.spartan_weaponry_unofficial.lead_lance": "Lance en plomb",
 	
-	// Longbows
 	"item.spartan_weaponry_unofficial.longbow_wood": "Arc long renforcé en bois",
 	"item.spartan_weaponry_unofficial.longbow_leather": "Arc long renforcé en cuir",
 	"item.spartan_weaponry_unofficial.longbow_iron": "Arc long renforcé en fer",
@@ -276,7 +257,6 @@
 	"item.spartan_weaponry_unofficial.longbow_nickel": "Arc long renforcé en nickel",
 	"item.spartan_weaponry_unofficial.longbow_lead": "Arc long renforcé en plomb",
 	
-	// Heavy Crossbows
 	"item.spartan_weaponry_unofficial.heavy_crossbow_wood": "Arbalète renforcée en bois",
 	"item.spartan_weaponry_unofficial.heavy_crossbow_leather": "Arbalète renforcée en cuir",
 	"item.spartan_weaponry_unofficial.heavy_crossbow_iron": "Arbalète renforcée en fer",
@@ -294,7 +274,6 @@
 	"item.spartan_weaponry_unofficial.heavy_crossbow_nickel": "Arbalète renforcée en nickel",
 	"item.spartan_weaponry_unofficial.heavy_crossbow_lead": "Arbalète renforcée en plomb",
 	
-	// Throwing Knives
 	"item.spartan_weaponry_unofficial.throwing_knife_wood": "Couteau de lancer en bois",
 	"item.spartan_weaponry_unofficial.stone_throwing_knife": "Couteau de lancer en pierre",
 	"item.spartan_weaponry_unofficial.iron_throwing_knife": "Couteau de lancer en fer",
@@ -312,7 +291,6 @@
 	"item.spartan_weaponry_unofficial.nickel_throwing_knife": "Couteau de lancer en nickel",
 	"item.spartan_weaponry_unofficial.lead_throwing_knife": "Couteau de lancer en plomb",
 	
-	// Tomahawks
 	"item.spartan_weaponry_unofficial.tomahawk_wood": "Tomahawk en bois",
 	"item.spartan_weaponry_unofficial.stone_tomahawk": "Tomahawk en pierre",
 	"item.spartan_weaponry_unofficial.iron_tomahawk": "Tomahawk en fer",
@@ -330,7 +308,6 @@
 	"item.spartan_weaponry_unofficial.nickel_tomahawk": "Tomahawk en nickel",
 	"item.spartan_weaponry_unofficial.lead_tomahawk": "Tomahawk en plomb",
 	
-	// Javelins
 	"item.spartan_weaponry_unofficial.javelin_wood": "Javelot en bois",
 	"item.spartan_weaponry_unofficial.stone_javelin": "Javelot en pierre",
 	"item.spartan_weaponry_unofficial.iron_javelin": "Javelot en fer",
@@ -348,7 +325,6 @@
 	"item.spartan_weaponry_unofficial.nickel_javelin": "Javelot en nickel",
 	"item.spartan_weaponry_unofficial.lead_javelin": "Javelot en plomb",
 	
-	// Parrying Daggers
 	"item.spartan_weaponry_unofficial.parrying_dagger_wood": "Dague parante en bois",
 	"item.spartan_weaponry_unofficial.stone_parrying_dagger": "Dague parante en pierre",
 	"item.spartan_weaponry_unofficial.iron_parrying_dagger": "Dague parante en fer",
@@ -366,7 +342,6 @@
 	"item.spartan_weaponry_unofficial.nickel_parrying_dagger": "Dague parante en nickel",
 	"item.spartan_weaponry_unofficial.lead_parrying_dagger": "Dague parante en plomb",
 	
-	// Boomerangs
 	"item.spartan_weaponry_unofficial.boomerang_wood": "Boomerang en bois",
 	"item.spartan_weaponry_unofficial.stone_boomerang": "Boomerang en pierre",
 	"item.spartan_weaponry_unofficial.iron_boomerang": "Boomerang en fer",
@@ -384,7 +359,6 @@
 	"item.spartan_weaponry_unofficial.nickel_boomerang": "Boomerang en nickel",
 	"item.spartan_weaponry_unofficial.lead_boomerang": "Boomerang en plomb",
 	
-	// Battleaxes
 	"item.spartan_weaponry_unofficial.battleaxe_wood": "Hache de guerre en bois",
 	"item.spartan_weaponry_unofficial.stone_battleaxe": "Hache de guerre en pierre",
 	"item.spartan_weaponry_unofficial.iron_battleaxe": "Hache de guerre en fer",
@@ -402,7 +376,6 @@
 	"item.spartan_weaponry_unofficial.nickel_battleaxe": "Hache de guerre en nickel",
 	"item.spartan_weaponry_unofficial.lead_battleaxe": "Hache de guerre en plomb",
 	
-	// Flanged Maces
 	"item.spartan_weaponry_unofficial.flanged_mace_wood": "Masse à collerette en bois",
 	"item.spartan_weaponry_unofficial.stone_flanged_mace": "Masse à collerette en pierre",
 	"item.spartan_weaponry_unofficial.iron_flanged_mace": "Masse à collerette en fer",
@@ -420,7 +393,6 @@
 	"item.spartan_weaponry_unofficial.nickel_flanged_mace": "Masse à collerette en nickel",
 	"item.spartan_weaponry_unofficial.lead_flanged_mace": "Masse à collerette en plomb",
 	
-	// Glaives
 	"item.spartan_weaponry_unofficial.glaive_wood": "Glaive en bois",
 	"item.spartan_weaponry_unofficial.stone_glaive": "Glaive en pierre",
 	"item.spartan_weaponry_unofficial.iron_glaive": "Glaive en fer",
@@ -438,7 +410,6 @@
 	"item.spartan_weaponry_unofficial.nickel_glaive": "Glaive en nickel",
 	"item.spartan_weaponry_unofficial.lead_glaive": "Glaive en plomb",
 	
-	// Quarterstaves
 	"item.spartan_weaponry_unofficial.quarterstaff_wood": "Bâton de combat en bois",
 	"item.spartan_weaponry_unofficial.stone_quarterstaff": "Bâton de combat en pierre",
 	"item.spartan_weaponry_unofficial.iron_quarterstaff": "Bâton de combat en fer",
@@ -456,7 +427,6 @@
 	"item.spartan_weaponry_unofficial.nickel_quarterstaff": "Bâton de combat en nickel",
 	"item.spartan_weaponry_unofficial.lead_quarterstaff": "Bâton de combat en plomb",
 	
-	// Arrows
 	"item.spartan_weaponry_unofficial.arrow_wood": "Flèche en bois",
 	"item.spartan_weaponry_unofficial.arrow_iron": "Flèche en fer",
 	"item.spartan_weaponry_unofficial.arrow_diamond": "Flèche en diamant",
@@ -473,13 +443,10 @@
 	"item.spartan_weaponry_unofficial.arrow_nickel": "Flèche en nickel",
 	"item.spartan_weaponry_unofficial.arrow_lead": "Flèche en plomb",
 	
-	// Bolts
 	"item.spartan_weaponry_unofficial.bolt": "Carreau",
 	"item.spartan_weaponry_unofficial.bolt_spectral": "Carreau spectral",
 	"item.spartan_weaponry_unofficial.bolt_diamond": "Carreau en diamant",
 	
-	// Tipped Projectiles
-	// Vanilla
 	"item.spartan_weaponry_unofficial.proj_tipped": "Pointe %s",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.empty": "Potion-Tipped %s",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.water": "%s d'éclaboussure",
@@ -501,33 +468,27 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.turtle_master": "%s du maître tortue",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.slow_falling": "%s de chute lente",
 	
-	// Quark
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.quark.resilience": "%s de stabilité",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.quark.resistance": "%s de courage",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.quark.danger_sight": "%s de Prescience",
 	
-	// Cyclic
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cyclic.haste": "%s de célérité",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cyclic.swimspeed": "%s de vitesse de nage",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cyclic.absorption": "%s de bonus de vie",
 	
-	// Apotheosis
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.haste": "%s de célérité",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.fatigue": "%s de fatigue de minage",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.wither": "%s de Wither",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.sundering": "%s de scission",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.knowledge": "%s du savoir ancien",
 	
-	// Silent Gems 3
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.insulating": "%s d'isolation",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.grounding": "%s de mise à terre",
 	
-	// Ars Nouveau
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.mana_regen_potion": "%s de régénération de mana",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.mana_regen_potion_long": "%s de régénération de mana",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.mana_regen_potion_strong": "%s de régénération de mana",
 	
-	// Quivers
 	"item.spartan_weaponry_unofficial.quiver_arrow_small": "Carquois de flèches léger",
 	"item.spartan_weaponry_unofficial.quiver_arrow_medium": "Carquois de flèches moyen",
 	"item.spartan_weaponry_unofficial.quiver_arrow_large": "Carquois de flèches lourd",
@@ -556,7 +517,6 @@
 	"item.spartan_weaponry_unofficial.weapon_oil.aquatic": "Huile aquatique",
 	"item.spartan_weaponry_unofficial.weapon_oil.ender": "Huile de l'ender",
 	
-	// Entities
 	"entity.spartan_weaponry_unofficial.arrow": "Flèche",
 	"entity.spartan_weaponry_unofficial.arrow_explosive": "Flèche explosive",
 	"entity.spartan_weaponry_unofficial.bolt": "Carreau",
@@ -566,7 +526,6 @@
 	"entity.spartan_weaponry_unofficial.javelin": "Javelot",
 	"entity.spartan_weaponry_unofficial.boomerang": "Boomerang",
 	
-	// Enchantments
 	"enchantment.spartan_weaponry_unofficial.throwing_range": "Poids léger",
 	"enchantment.spartan_weaponry_unofficial.throwing_range.desc": "Augmente la distance de lancer de cette arme",
 	"enchantment.spartan_weaponry_unofficial.throwing_damage": "Pointu",
@@ -578,8 +537,6 @@
 	"enchantment.spartan_weaponry_unofficial.throwing_hydrodynamic": "Hydrodynamique",
 	"enchantment.spartan_weaponry_unofficial.throwing_hydrodynamic.desc": "Permet aux armes à lancer de fonctionner sous l'eau",
 	
-	// Tooltips
-	// Weapon Traits
 	"tooltip.spartan_weaponry_unofficial.traits": "Caractéristiques: %s",
 	"tooltip.spartan_weaponry_unofficial.show_details": "[Presser %s pour afficher les détails de l'arme]",
 	"tooltip.spartan_weaponry_unofficial.showing_details": "[Afficher les détails]",
@@ -632,7 +589,6 @@
 	"tooltip.spartan_weaponry_unofficial.trait.heavy": "Lourd",
 	"tooltip.spartan_weaponry_unofficial.trait.heavy.desc": "Ralentit la vitesse d'attaque, la vitesse d'utilisation des armes à distance ou le temps de rechargement",
 	
-	// Descriptions	
 	"tooltip.spartan_weaponry_unofficial.handle.desc": "Utilisé pour la plupart des armes",
 	"tooltip.spartan_weaponry_unofficial.pole.desc": "Utilisé pour les armes à perche",
 	"tooltip.spartan_weaponry_unofficial.explosive_charge.desc": "Utilisé pour les explosifs les flèches et les dynamites",
@@ -655,10 +611,7 @@
 	"tooltip.spartan_weaponry_unofficial.heavy_crossbow.desc_3": "Charger le tir au maximum pour une bonne précision.",
 	"tooltip.spartan_weaponry_unofficial.heavy_crossbow.loaded_bolt": "Chargée avec : %s",
 	
-	//"tooltip.spartan_weaponry_unofficial.tipped_arrow.crafting": "Place 8 arrows in with a Lingering Potion to craft Tipped Arrows with that Potion effect.",
-	//"tooltip.spartan_weaponry_unofficial.tipped_bolt.crafting": "Place 8 bolts in with a Lingering Potion to craft Tipped Bolts with that Potion effect.",
 	
-	// Modifiers
 	"tooltip.spartan_weaponry_unofficial.modifiers": "Modificateurs :",
 	"tooltip.spartan_weaponry_unofficial.modifiers.ammo.type": "Type de projectile : %s",
 	"tooltip.spartan_weaponry_unofficial.modifiers.ammo.arrow": "Flèches",
@@ -695,21 +648,16 @@
 	
 	"tooltip.spartan_weaponry_unofficial.highlight_heavy_crossbow": "%s [%s x%d]",
 	
-	// Messages (overlay & chat)
 	"message.spartan_weaponry_unofficial.ammo_collect_toggle": "Collecte de munitions : %s",
 	"message.spartan_weaponry_unofficial.quiver_not_found": "Aucun carquois trouvé !",
 	
-	// Key Binds
 	"key.spartan_weaponry_unofficial.category.title": "Spartan Weaponry",
 	"key.spartan_weaponry_unofficial.access_quiver": "Accès au carquois équipé",
 	
-	// Attributes
 	"attribute.spartan_weaponry_unofficial.attack_reach": "Attaquer portée",
 	
-	// Dev tooltips
 	"dev.spartan_weaponry_unofficial.wip": "Actuellement en cours de développement (WIP)",
 	
-	// Advancements
 	"advancement.spartan_weaponry_unofficial.root.title": "Spartan Weaponry",
 	"advancement.spartan_weaponry_unofficial.root.desc": "Abondance d'armes !",
 	"advancement.spartan_weaponry_unofficial.craftDagger": "La meilleure amie d'une fripouille",
@@ -775,7 +723,6 @@
 	"advancement.spartan_weaponry_unofficial.returnKill": "Attention ! Il revient !",
 	"advancement.spartan_weaponry_unofficial.returnKill.desc": "Tuer une entité avec un Boomerang lorsqu'il revient vers vous.",
 	
-	// Subtitles
 	"subtitle.spartan_weaponry_unofficial.dagger_throw": "Dague de lancer lancée",
 	"subtitle.spartan_weaponry_unofficial.dagger_hit_mob": "Collision d'une dague de lancer",
 	"subtitle.spartan_weaponry_unofficial.dagger_hit_ground": "Dague de lancer heurtant le sol",
@@ -795,7 +742,6 @@
 	"subtitle.spartan_weaponry_unofficial.boomerang_hit_ground": "Le boomerang heurte le sol"
 ,
 	
-	// 兼容性翻译键 - 用于支持旧的注册名格式
 	"item.spartan_weaponry_unofficial.scythe_wooden": "Faux en bois",
 	"item.spartan_weaponry_unofficial.throwing_knife_stone": "Couteau de lancer en pierre",
 	"item.spartan_weaponry_unofficial.throwing_knife_diamond": "Couteau de lancer en diamant",
