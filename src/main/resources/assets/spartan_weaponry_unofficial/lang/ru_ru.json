@@ -1,12 +1,9 @@
 {
-	// Item Groups (Creative Tabs)
 	"itemGroup.spartan_weaponry_unofficial.basic": "Спартанское вооружение: Ванильные материалы",
 	"itemGroup.spartan_weaponry_unofficial.modded": "Спартанское вооружение: Модификационные материалы",
 	"itemGroup.spartan_weaponry_unofficial.arrows_bolts": "Спартанское вооружение: Стрелы и Пули",
 
-	// Items
 	
-	// Handles/Poles
 	"item.spartan_weaponry_unofficial.simple_handle": "Примитивная  рукоятка",
 	"item.spartan_weaponry_unofficial.handle": "Рукоятка",
 	"item.spartan_weaponry_unofficial.simple_pole": "Примитивный шест",
@@ -14,7 +11,6 @@
 	"item.spartan_weaponry_unofficial.explosive_charge": "Пирозаряд",
 	"item.spartan_weaponry_unofficial.greaseball": "Шарик смазки",
 	
-	// Daggers
 	"item.spartan_weaponry_unofficial.wooden_dagger": "Деревянный кинжал",
 	"item.spartan_weaponry_unofficial.stone_dagger": "Каменный кинжал",
 	"item.spartan_weaponry_unofficial.copper_dagger": "Медный кинжал",
@@ -35,7 +31,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_dagger": "Алюминиевый кинжал",
 	"item.spartan_weaponry_unofficial.custom_dagger": "%s Кинжал",
 	
-	// Parrying Daggers
 	"item.spartan_weaponry_unofficial.wooden_parrying_dagger": "Деревянный парирующий кинжал",
 	"item.spartan_weaponry_unofficial.stone_parrying_dagger": "Каменный парирующий кинжал",
 	"item.spartan_weaponry_unofficial.copper_parrying_dagger": "Медный парирующий кинжал",
@@ -56,7 +51,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_parrying_dagger": "Алюминиевый парирующий кинжал",
 	"item.spartan_weaponry_unofficial.custom_parrying_dagger": "%s Парирующий кинжал",
 	
-	// Longswords
 	"item.spartan_weaponry_unofficial.wooden_longsword": "Деревянный полутораручный меч",
 	"item.spartan_weaponry_unofficial.stone_longsword": "Каменный полутораручный меч",
 	"item.spartan_weaponry_unofficial.copper_longsword": "Медный полутораручный меч",
@@ -77,7 +71,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_longsword": "Алюминиевый полутораручный меч",
 	"item.spartan_weaponry_unofficial.custom_longsword": "%s Полутораручный меч",
 	
-	// Katanas
 	"item.spartan_weaponry_unofficial.wooden_katana": "Деревянный самурайский меч",
 	"item.spartan_weaponry_unofficial.stone_katana": "Каменный самурайский меч",
 	"item.spartan_weaponry_unofficial.copper_katana": "Медный самурайский меч",
@@ -98,7 +91,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_katana": "Алюминиевый самурайский меч",
 	"item.spartan_weaponry_unofficial.custom_katana": "%s Самурайский меч",
 	
-	// Sabers
 	"item.spartan_weaponry_unofficial.wooden_saber": "Деревянная сабля",
 	"item.spartan_weaponry_unofficial.stone_saber": "Каменная сабля",
 	"item.spartan_weaponry_unofficial.copper_saber": "Медная сабля",
@@ -119,7 +111,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_saber": "Алюминиевая сабля",
 	"item.spartan_weaponry_unofficial.custom_saber": "%s Сабля",
 	
-	// Rapiers
 	"item.spartan_weaponry_unofficial.wooden_rapier": "Деревянная рапира",
 	"item.spartan_weaponry_unofficial.stone_rapier": "Каменная рапира",
 	"item.spartan_weaponry_unofficial.copper_rapier": "Медная рапира",
@@ -140,7 +131,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_rapier": "Алюминиевая рапира",
 	"item.spartan_weaponry_unofficial.custom_rapier": "%s Рапира",
 	
-	// Greatswords
 	"item.spartan_weaponry_unofficial.wooden_greatsword": "Деревянный двуручный меч",
 	"item.spartan_weaponry_unofficial.stone_greatsword": "Каменный двуручный меч",
 	"item.spartan_weaponry_unofficial.copper_greatsword": "Медный двуручный меч",
@@ -161,15 +151,12 @@
 	"item.spartan_weaponry_unofficial.aluminum_greatsword": "Алюминиевый двуручный меч",
 	"item.spartan_weaponry_unofficial.custom_greatsword": "%s Двуручный меч",
 	
-	// Cestus
 	"item.spartan_weaponry_unofficial.cestus": "Перчатка",
 	"item.spartan_weaponry_unofficial.studded_cestus": "Шипованная перчатка",
 	
-	// Clubs
 	"item.spartan_weaponry_unofficial.wooden_club": "Деревянная дубинка",
 	"item.spartan_weaponry_unofficial.studded_club": "Шипованная дубинка",
 	
-	// Battle Hammers
 	"item.spartan_weaponry_unofficial.wooden_battle_hammer": "Деревянный боевой молот",
 	"item.spartan_weaponry_unofficial.stone_battle_hammer": "Каменный боевой молот",
 	"item.spartan_weaponry_unofficial.copper_battle_hammer": "Медный боевой молот",
@@ -190,7 +177,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_battle_hammer": "Алюминиевый боевой молот",
 	"item.spartan_weaponry_unofficial.custom_battle_hammer": "%s Боевой молот",
 	
-	// Warhammers
 	"item.spartan_weaponry_unofficial.wooden_warhammer": "Деревянный клевец",
 	"item.spartan_weaponry_unofficial.stone_warhammer": "Каменный клевец",
 	"item.spartan_weaponry_unofficial.copper_warhammer": "Медный клевец",
@@ -211,7 +197,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_warhammer": "Алюминиевый клевец",
 	"item.spartan_weaponry_unofficial.custom_warhammer": "%s Клевец",
 	
-	// Spears
 	"item.spartan_weaponry_unofficial.wooden_spear": "Деревянное копьё",
 	"item.spartan_weaponry_unofficial.stone_spear": "Каменное копьё",
 	"item.spartan_weaponry_unofficial.copper_spear": "Медное копьё",
@@ -232,7 +217,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_spear": "Алюминиевое копьё",
 	"item.spartan_weaponry_unofficial.custom_spear": "%s Копьё",
 	
-	// Halberds
 	"item.spartan_weaponry_unofficial.wooden_halberd": "Деревянная алебарда",
 	"item.spartan_weaponry_unofficial.stone_halberd": "Каменная алебарда",
 	"item.spartan_weaponry_unofficial.copper_halberd": "Медная алебарда",
@@ -253,7 +237,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_halberd": "Алюминиевая алебарда",
 	"item.spartan_weaponry_unofficial.custom_halberd": "%s Алебарда",
 	
-	// Pikes
 	"item.spartan_weaponry_unofficial.wooden_pike": "Деревянная пика",
 	"item.spartan_weaponry_unofficial.stone_pike": "Каменная пика",
 	"item.spartan_weaponry_unofficial.copper_pike": "Медная пика",
@@ -274,7 +257,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_pike": "Алюминиевая пика",
 	"item.spartan_weaponry_unofficial.custom_pike": "%s Пика",
 	
-	// Lances
 	"item.spartan_weaponry_unofficial.wooden_lance": "Деревянное турнирное копьё",
 	"item.spartan_weaponry_unofficial.stone_lance": "Каменное турнирное копьё",
 	"item.spartan_weaponry_unofficial.copper_lance": "Медное турнирное копьё",
@@ -295,7 +277,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_lance": "Алюминиевое турнирное копьё",
 	"item.spartan_weaponry_unofficial.custom_lance": "%s Турнирное копьё",
 	
-	// Longbows
 	"item.spartan_weaponry_unofficial.longbow_wooden_strengthened": "Деревянный большой лук",
 	"item.spartan_weaponry_unofficial.longbow_leather_strengthened": "Упрочнённый кожей большой лук",
 	"item.spartan_weaponry_unofficial.longbow_copper_strengthened": "Упрочнённый медью большой лук",
@@ -316,7 +297,6 @@
 	"item.spartan_weaponry_unofficial.longbow_aluminum_strengthened": "Упрочнённый алюминием большой лук",
 	"item.spartan_weaponry_unofficial.custom_longbow": "%s-Большой лук",
 	
-	// Heavy Crossbows
 	"item.spartan_weaponry_unofficial.heavy_crossbow_wooden_strengthened": "Деревянный крупный арбалет",
 	"item.spartan_weaponry_unofficial.heavy_crossbow_leather_strengthened": "Упрочнённый кожей крупный арбалет",
 	"item.spartan_weaponry_unofficial.heavy_crossbow_copper_strengthened": "Упрочнённый медью крупный арбалет",
@@ -337,7 +317,6 @@
 	"item.spartan_weaponry_unofficial.heavy_crossbow_aluminum_strengthened": "Упрочнённый алюминием крупный арбалет",
 	"item.spartan_weaponry_unofficial.custom_heavy_crossbow": "%s-Крупный арбалет",
 	
-	// Throwing Knives
 	"item.spartan_weaponry_unofficial.wooden_throwing_knife": "Деревянный нож для метания",
 	"item.spartan_weaponry_unofficial.stone_throwing_knife": "Каменный нож для метания",
 	"item.spartan_weaponry_unofficial.copper_throwing_knife": "Медный нож для метания",
@@ -358,7 +337,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_throwing_knife": "Алюминиевый нож для метания",
 	"item.spartan_weaponry_unofficial.custom_throwing_knife": "%s Нож для метания",
 	
-	// Tomahawks
 	"item.spartan_weaponry_unofficial.wooden_tomahawk": "Деревянный томагавк",
 	"item.spartan_weaponry_unofficial.stone_tomahawk": "Каменный томагавк",
 	"item.spartan_weaponry_unofficial.copper_tomahawk": "Медный томагавк",
@@ -379,7 +357,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_tomahawk": "Алюминиевый томагавк",
 	"item.spartan_weaponry_unofficial.custom_tomahawk": "%s Томагавк",
 	
-	// Javelins
 	"item.spartan_weaponry_unofficial.wooden_javelin": "Деревянное метательное копьё",
 	"item.spartan_weaponry_unofficial.stone_javelin": "Каменное метательное копьё",
 	"item.spartan_weaponry_unofficial.copper_javelin": "Медное метательное копьё",
@@ -400,7 +377,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_javelin": "Алюминиевое метательное копьё",
 	"item.spartan_weaponry_unofficial.custom_javelin": "%s Метательное копьё",
 	
-	// Boomerangs
 	"item.spartan_weaponry_unofficial.wooden_boomerang": "Деревянный бумеранг",
 	"item.spartan_weaponry_unofficial.stone_boomerang": "Каменный бумеранг",
 	"item.spartan_weaponry_unofficial.copper_boomerang": "Медный бумеранг",
@@ -421,7 +397,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_boomerang": "Алюминиевый бумеранг",
 	"item.spartan_weaponry_unofficial.custom_boomerang": "%s Бумеранг",
 	
-	// Battleaxes
 	"item.spartan_weaponry_unofficial.wooden_battleaxe": "Деревянный боевой топор",
 	"item.spartan_weaponry_unofficial.stone_battleaxe": "Каменный боевой топор",
 	"item.spartan_weaponry_unofficial.copper_battleaxe": "Медный боевой топор",
@@ -442,7 +417,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_battleaxe": "Алюминиевый боевой топор",
 	"item.spartan_weaponry_unofficial.custom_battleaxe": "%s Боевой топор",
 	
-	// Flanged Maces
 	"item.spartan_weaponry_unofficial.wooden_flanged_mace": "Деревянный пернач",
 	"item.spartan_weaponry_unofficial.stone_flanged_mace": "Каменный пернач",
 	"item.spartan_weaponry_unofficial.copper_flanged_mace": "Медный пернач",
@@ -463,7 +437,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_flanged_mace": "Алюминиевый пернач",
 	"item.spartan_weaponry_unofficial.custom_flanged_mace": "%s Пернач",
 	
-	// Glaives
 	"item.spartan_weaponry_unofficial.wooden_glaive": "Деревянная глевия",
 	"item.spartan_weaponry_unofficial.stone_glaive": "Каменная глевия",
 	"item.spartan_weaponry_unofficial.copper_glaive": "Медная глевия",
@@ -484,7 +457,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_glaive": "Алюминиевая глевия",
 	"item.spartan_weaponry_unofficial.custom_glaive": "%s Глевия",
 	
-	// Quarterstaves
 	"item.spartan_weaponry_unofficial.wooden_quarterstaff": "Деревянный боевой посох",
 	"item.spartan_weaponry_unofficial.stone_quarterstaff": "Каменный боевой посох",
 	"item.spartan_weaponry_unofficial.copper_quarterstaff": "Медный боевой посох",
@@ -505,7 +477,6 @@
 	"item.spartan_weaponry_unofficial.aluminum_quarterstaff": "Алюминиевый боевой посох",
 	"item.spartan_weaponry_unofficial.custom_quarterstaff": "%s Боевой посох",
 	
-	// Scythes
 	"item.spartan_weaponry_unofficial.wooden_scythe": "Деревянная коса",
 	"item.spartan_weaponry_unofficial.stone_scythe": "Каменная коса",
 	"item.spartan_weaponry_unofficial.copper_scythe": "Медная коса",
@@ -526,14 +497,12 @@
 	"item.spartan_weaponry_unofficial.aluminum_scythe": "Алюминиевая коса",
 	"item.spartan_weaponry_unofficial.custom_scythe": "%s Коса",
 	
-	// Arrows
 	"item.spartan_weaponry_unofficial.wooden_arrow": "Деревянная стрела",
 	"item.spartan_weaponry_unofficial.copper_arrow": "Медная стрела",
 	"item.spartan_weaponry_unofficial.iron_arrow": "Железная стрела",
 	"item.spartan_weaponry_unofficial.diamond_arrow": "Алмазная стрела",
 	"item.spartan_weaponry_unofficial.netherite_arrow": "Незеритовая стрела",
 	"item.spartan_weaponry_unofficial.explosive_arrow": "Взрывная стрела",
-	// NOTE: The following are not implemented! These might not remain.
 	"item.spartan_weaponry_unofficial.tin_arrow": "Оловянная стрела",
 	"item.spartan_weaponry_unofficial.bronze_arrow": "Бронзовая стрела",
 	"item.spartan_weaponry_unofficial.steel_arrow": "Стальная стрела",
@@ -544,15 +513,12 @@
 	"item.spartan_weaponry_unofficial.invar_arrow": "Инваровая стрела",
 	"item.spartan_weaponry_unofficial.platinum_arrow": "Платиновая стрела",
 	
-	// Bolts
 	"item.spartan_weaponry_unofficial.bolt": "Арбалетная стрела",
 	"item.spartan_weaponry_unofficial.spectral_bolt": "Спектральная арбалетная стрела",
 	"item.spartan_weaponry_unofficial.copper_bolt": "Медная арбалетная стрела",
 	"item.spartan_weaponry_unofficial.diamond_bolt": "Алмазная арбалетная стрела",
 	"item.spartan_weaponry_unofficial.netherite_bolt": "Незеритовая арбалетная стрела",
 	
-	// Tipped Projectiles
-	// Vanilla
 	"item.spartan_weaponry_unofficial.proj_tipped": "с наконечником %s",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.empty": "%s смоченный зельем",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.water": "%s с водяной взвесью",
@@ -574,19 +540,16 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.turtle_master": "%s черепашьей мощи",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.slow_falling": "%s плавного падения",
 	
-	// Quark
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.quark.resilience": "%s стойкости",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.quark.resistance": "%s сопротивления",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.quark.danger_sight": "%s предвидения",
 	
-	// Cyclic
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cyclic_haste": "%s спешки",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cyclic_strong_haste": "%s спешки II",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cyclic_stun": "%s парализованности",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cyclic_swimspeed": "%s скорости плавания",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cyclic_absorption": "%s поглощения",
 	
-	// Apotheosis
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.haste": "%s спешки",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.fatigue": "%s утомления",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.resistance": "%s сопротивления",
@@ -595,11 +558,9 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.sundering": "%s раскола",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.knowledge": "%s древних знаний",
 	
-	// Silent Gems 3
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.insulating": "%s изоляции",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.grounding": "%s заземления",
 	
-	// Upgrade Aquatic
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.insomnia": "%s бессонницы",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.insomnia_strong": "%s бессонницы",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.restfulness": "%s успокоения",
@@ -611,10 +572,8 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.vibing_strong": "%s вибрации",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.vibing_long": "%s вибрации",
 	
-	// Autumnity
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.extension": "%s расширения",
 	
-	// Ars Nouveau
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.mana_regen_potion": "%s мана регенерации",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.mana_regen_potion_long": "%s мана регенерации",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.mana_regen_potion_strong": "%s мана регенерации",
@@ -634,13 +593,11 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.shielding_potion_long": "%s защиты",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.shielding_potion_strong": "%s защиты",
 	
-	// Ars Elemental
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.enderference_potion": "%s анти-телепорта",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.enderference_potion_long": "%s антителепорта",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.shock_potion": "%s статического электричества",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.shock_potion_long": "%s статического электричества",
 	
-	// Potions Master
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.coal_sight": "%s угольного восприятия",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.iron_sight": "%s железного восприятия",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.redstone_sight": "%s редстоунского восприятия",
@@ -667,26 +624,22 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.unobtainium_sight": "%s восприятие юнобтания",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.bismuth_sight": "%s висмутового восприятия",
 	
-	// Eidolon
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.chilled": "%s обморожения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_chilled": "%s обморожения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.anchored": "%s закрепления",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_anchored": "%s закрепления",
 	
-	// The Abyss
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.abyspower": "%s силы бездны",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.fear": "%s страха",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.ghostvision": "%s призрачного видения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.node_potion": "%s of узлового зелья",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.time_stop_potion_effect": "%s остановки времени",
 	
-	// Wilds
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.bane_potion": "%s проклятия",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.knockback_potion": "Отбрасывающая %s",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.nausea_potion": "%s тошноты",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.noisy_potion": "Шумная %s",
 	
-	// Astemir's Forest Craft
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.bat_vision": "%s зрения летучей мыши",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.bat_vision_long": "%s зрения летучей мыши",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.broken_armor": "%s поломанной брони",
@@ -700,7 +653,6 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.thorns_long": "%s шипов",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.thorns_strong": "%s шипов",
 	
-	// Alex's Mobs
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.bug_pheremones": "%s жучьих феромонов",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_bug_pheremones": "%s жучьих феромонов",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.clinging": "%s цепкости",
@@ -717,19 +669,15 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.strong_soulsteal": "%s кражи души",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.speed_iii": "%s скорости III",
 	
-	// Stalwart Dungeons
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.burning": "%s горения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.spore": "%s споры",
 	
-	// Survive
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.cold_resistance": "%s сопротивления к холоду",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.heat_resistance": "%s сопротивления к жаре",
 	
-	// BetterEnd
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.end_veil": "%s завесы Энда",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_end_veil": "%s завесы Энда",
 	
-	// Nether Agriculture
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.flight": "%s полёта",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_flight": "%s полёта",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.warp": "%s деформации",
@@ -737,43 +685,33 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.strong_warp": "%s деформации",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_strong_warp": "%s деформации",
 	
-	// Infernal Expansion
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.infection": "%s инфекции",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.luminous": "%s яркости",
 	
-	// Lostsould
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.lightflight": "%s состояния души",
 	
-	// Buzzier Bees
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_luck": "%s везения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.strong_luck": "%s везения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.unluck": "%s невезения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_unluck": "%s невезения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.strong_unluck": "%s невезения",
 	
-	// Omnis
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.magic_proficiency": "%s магического мастерства",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_magic_proficiency": "%s магического мастерства",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.strong_magic_proficiency": "%s магического мастерства",
 	
-	// Greek Fantasy
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.mirror": "%s отражения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.swine": "%s свинства",
 	
-	// Dungeons Gear
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.oakwood_brew": "%s дубовой брони",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.shadow_brew": "%s теневой формы",
 	
-	// Nourished End
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.pastey": "%s пастообразности",
 	
-	// Mowzie's Mobs
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.poison_resist": "%s сопротивления к зельям",
 	
-	// Desolation
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.potion_of_cinder_soul": "%s зелья пепельной души",
 	
-	// Atmospheric
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.relief": "%s облегчения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.relief_long": "%s облегчения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.relief_strong": "%s облегчения",
@@ -781,14 +719,11 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.worsening_long": "%s ухудшения",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.worsening_strong": "%s ухудшения",
 	
-	// Environmental
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.vitality": "%s жизненной силы",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.vitality_strong": "%s жизненной силы",
 	
-	// Nether Exoticism
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.wither_cure": "%s антииссушения",
 	
-	// Corail Tombstone
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.earthly_garden": "%s земного сада",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.bait": "%s наживки",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.frostbite": "%s обморожения",
@@ -796,23 +731,18 @@
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.discretion": "%s осмотрительности",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.restoration": "%s восстановления",
 	
-	// Apotheosis
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.grievous": "%s лечебного ослабления",
 	
-	// The Undergarden
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.brittleness": "%s хрупкости",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.featherweight": "%s лёгкости",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.virulent_resistance": "%s сопротивления к злобе",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.glowing": "%s свечения",
 	
-	// Naturalist (Glowing is already defined above)
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.forest_dasher": "%s лесной ярости",
 	
-	// Deeper and Darker
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.sculk_affinity": "%s родства со скалком",
 	"item.spartan_weaponry_unofficial.proj_tipped.effect.long_sculk_affinity": "%s родства со скалком",
 	
-	// Quivers
 	"item.spartan_weaponry_unofficial.small_arrow_quiver": "Малый колчан для стрел",
 	"item.spartan_weaponry_unofficial.medium_arrow_quiver": "Средний колчан для стрел",
 	"item.spartan_weaponry_unofficial.large_arrow_quiver": "Большой колчан для стрел",
@@ -854,7 +784,6 @@
 	"item.spartan_weaponry_unofficial.weapon_oil.wither_strong": "Мощное иссушающее масло",
 	"item.spartan_weaponry_unofficial.weapon_oil.potion": "Масло",
 	
-	// Blocks (Blocks!!!???)
 	"block.spartan_weaponry_unofficial.blaze_head": "Голова Ифрита",
 	"block.spartan_weaponry_unofficial.enderman_head": "Голова Эндермена",
 	"block.spartan_weaponry_unofficial.spider_head": "Голова Паука",
@@ -867,7 +796,6 @@
 	"block.spartan_weaponry_unofficial.illager_head": "Голова Зловреда",
 	"block.spartan_weaponry_unofficial.witch_head": "Голова Ведьмы",
 	
-	// Entities
 	"entity.spartan_weaponry_unofficial.arrow": "Стрела",
 	"entity.spartan_weaponry_unofficial.explosive_arrow": "Взрывная стрела",
 	"entity.spartan_weaponry_unofficial.bolt": "Арбалетный снаряд",
@@ -878,7 +806,6 @@
 	"entity.spartan_weaponry_unofficial.javelin": "Метательное копьё",
 	"entity.spartan_weaponry_unofficial.boomerang": "Бумеранг",
 	
-	// Enchantments
 	"enchantment.spartan_weaponry_unofficial.propel": "Толчок",
 	"enchantment.spartan_weaponry_unofficial.propel.desc": "Увеличивает дальность броска этого оружия",
 	"enchantment.spartan_weaponry_unofficial.razors_edge": "Острый наконечник",
@@ -898,8 +825,6 @@
 	"enchantment.spartan_weaponry_unofficial.collectorang": "Подбиранг",
 	"enchantment.spartan_weaponry_unofficial.collectorang.desc": "Позволяет Бумерангу подбирать предметы с земли по 1 стопке/сфере опыта за уровень",
 	
-	// Tooltips
-	// Material Names
 	"tooltip.spartan_weaponry_unofficial.material.wood": "Дерево",
 	"tooltip.spartan_weaponry_unofficial.material.stone": "Камень",
 	"tooltip.spartan_weaponry_unofficial.material.leather": "Кожа",
@@ -921,7 +846,6 @@
 	"tooltip.spartan_weaponry_unofficial.material.platinum": "Платина",
 	"tooltip.spartan_weaponry_unofficial.material.aluminum": "Алюминий",
 	
-	// Weapon Traits
 	"tooltip.spartan_weaponry_unofficial.traits": "Особенности: %s",
 	"tooltip.spartan_weaponry_unofficial.show_details": "[Нажми %s, чтобы показать подробности.]",
 	"tooltip.spartan_weaponry_unofficial.showing_details": "[Отображение подробностей.]",
@@ -998,7 +922,6 @@
 	"tooltip.spartan_weaponry_unofficial.trait.hammer_slam": "Удар по площади",
 	"tooltip.spartan_weaponry_unofficial.trait.hammer_slam.desc": "Атакует всех противников в небольшой области, нанося половину урона оружия.",
 	
-	// Descriptions	
 	"tooltip.spartan_weaponry_unofficial.simple_handle.desc": "Примитивная рукоятка, подходящая для обычного оружия. Используйте палку на траве, чтобы создать.",
 	"tooltip.spartan_weaponry_unofficial.handle.desc": "Рукоятка более высокого качества, используемая для большинства видов оружия.",
 	"tooltip.spartan_weaponry_unofficial.simple_pole.desc": "Примитивный шест, подходящий для базового древкового оружия.",
@@ -1008,7 +931,6 @@
 	"tooltip.spartan_weaponry_unofficial.dynamite.desc": "Взрывается через %f секунд после броска, производя взрыв меньше, чем у тротила.",
 	"tooltip.spartan_weaponry_unofficial.dynamite.terrain_damage": "Наносит урон местности, если включен грифинг мобов.",
 	"tooltip.spartan_weaponry_unofficial.dynamite.no_terrain_damage": "Не повредит местность, даже если включен грифинг мобов.",
-	//"tooltip.spartan_weaponry_unofficial.weapon_oil_mundane.desc": "Базовое масло для покрытия оружия. Ничего не делает, если не сварено из ингредиентов в Варочной стойке.",
 	"tooltip.spartan_weaponry_unofficial.weapon_oil.desc": "Смажьте оружие этим маслом, чтобы придать этому оружию особые бонусы. Имеет ограниченное использование.",
 	
 	"tooltip.spartan_weaponry_unofficial.blaze_head.desc": "Можно получить, убив Ифрита оружием с особенностью «Обезглавливание».",
@@ -1040,10 +962,7 @@
 	"tooltip.spartan_weaponry_unofficial.oiled": "Применено: %s",
 	"tooltip.spartan_weaponry_unofficial.oiled_uses": "Использует: %d/%d",
 	
-	//"tooltip.spartan_weaponry_unofficial.tipped_arrow.crafting": "Place 8 arrows in with a Lingering Potion to craft Tipped Arrows with that Potion effect.",
-	//"tooltip.spartan_weaponry_unofficial.tipped_bolt.crafting": "Place 8 bolts in with a Lingering Potion to craft Tipped Bolts with that Potion effect.",
 	
-	// Modifiers
 	"tooltip.spartan_weaponry_unofficial.modifiers": "Модификаторы:",
 	"tooltip.spartan_weaponry_unofficial.modifiers.ammo.type": "Тип боеприпасов: %s",
 	"tooltip.spartan_weaponry_unofficial.modifiers.ammo.arrow": "Стрелы",
@@ -1100,12 +1019,10 @@
 	"tooltip.spartan_weaponry_unofficial.uncraftable_missing_material": "Не может быть создан; Отсутствует тег предмета \"%s\"",
 	"tooltip.spartan_weaponry_unofficial.highlight_heavy_crossbow": "%s [%s x%d]",
 	
-	// GUI
 	"gui.spartan_weaponry_unofficial.set_priority_slot": "Поставить приоритетный слот / Переключить боеприпас",
 	"gui.spartan_weaponry_unofficial.ammo_collect_enabled": "Сбор боеприпасов включен",
 	"gui.spartan_weaponry_unofficial.ammo_collect_disabled": "Сбор боеприпасов выключен",
 	
-	// Commands
 	"command.spartan_weaponry_unofficial.apply_oil.success": "Успешно применено масло '%s' к предмету '%s' от игрока '%s'.",
 	"command.spartan_weaponry_unofficial.apply_potion_oil.success": "Успешно применено масло с эффектом '%s' к предмету '%s' от игрока '%s'.",
 	"command.spartan_weaponry_unofficial.clear_oil.success": "Успешно удалены эффекты масла с предмета '%s' у игрока '%s'.",
@@ -1116,7 +1033,6 @@
 	"command.spartan_weaponry_unofficial.apply_oil.error.no_item": "Невозможно применить масло; Нет удерживаемого предмета для игрока '%s'",
 	"command.spartan_weaponry_unofficial.apply_oil.error.incompatible_item": "Невозможно применить масло на предмете '%s'; Несовместимый предмет не является частью тега 'spartan_weaponry_unofficial:oilable_weapons'",
 	
-	// Messages (overlay & chat)
 	"message.spartan_weaponry_unofficial.ammo_collect_toggle": "Сбор боеприпасов: %s",
 	"message.spartan_weaponry_unofficial.quiver_not_found": "Колчан не найден!",
 	"message.spartan_weaponry_unofficial.oil_applied": "Применено %s на %s",
@@ -1124,21 +1040,16 @@
 	"message.spartan_weaponry_unofficial.weapon_already_oiled": "Невозможно применить %s, %s уже смазано",
 	"message.spartan_weaponry_unofficial.oil_depleted": "%s на %s стёрлось",
 	
-	// Effects
 	"effect.spartan_weaponry_unofficial.ender_disruption": "Нарушение края",
 	"effect.spartan_weaponry_unofficial.ender_disruption.description": "Предотвращает телепортацию пораженных мобов с помощью жемчуга Края, плода коруса и естественных способностей мобов Края.",
 	
-	// Key Binds
 	"key.spartan_weaponry_unofficial.category.title": "Спартанское вооружение",
 	"key.spartan_weaponry_unofficial.access_quiver": "Доступ к снаряжённому колчану.",
 	
-	// Attributes
 	"attribute.spartan_weaponry_unofficial.attack_reach": "Дальность атаки",
 	
-	// Dev tooltips
 	"dev.spartan_weaponry_unofficial.wip": "В данный момент в стадии разработки (ВСР).",
 	
-	// Advancements
 	"advancement.spartan_weaponry_unofficial.root.title": "Спартанское вооружение",
 	"advancement.spartan_weaponry_unofficial.root.desc": "Огромное количество оружия!",
 	"advancement.spartan_weaponry_unofficial.craft_dagger.title": "Лучший друг плута",
@@ -1205,13 +1116,11 @@
 	"advancement.spartan_weaponry_unofficial.upgrade_netherite.desc": "Улучшите любое алмазное оружие до его незеритового эквивалента",
 	"advancement.spartan_weaponry_unofficial.brew_oil.title": "Смазочных дел мастер",
 	"advancement.spartan_weaponry_unofficial.brew_oil.desc": "Приготовьте масло, чтобы увеличить урон от оружия",
-	// Coming soon(TM)... probably
 	"advancement.spartan_weaponry_unofficial.bounce_kill.title": "Допрыгался!",
 	"advancement.spartan_weaponry_unofficial.bounce_kill.desc": "Убейте моба, отскочившим бумерангом от ближайшей поверхности.",
 	"advancement.spartan_weaponry_unofficial.return_kill.title": "А я говорил, что он возвращается!",
 	"advancement.spartan_weaponry_unofficial.return_kill.desc": "Убейте моба бумерангом, когда он возвращается к вам",
 	
-	// Subtitles
 	"subtitle.spartan_weaponry_unofficial.thrown_weapon_throw": "Оружие брошено",
 	"subtitle.spartan_weaponry_unofficial.thrown_weapon_hit_mob": "Оружие поражает моба",
 	"subtitle.spartan_weaponry_unofficial.thrown_weapon_hit_ground": "Оружие ударилось об землю",
@@ -1234,7 +1143,6 @@
 	"subtitle.spartan_weaponry_unofficial.hammer_slams_into_ground": "Молот сотрясает землю."
 ,
 	
-	// 兼容性翻译键 - 用于支持旧的注册名格式
 	"item.spartan_weaponry_unofficial.glaive_wooden": "Деревянная глевия",
 	"item.spartan_weaponry_unofficial.quarterstaff_wooden": "Деревянный боевой посох",
 	"item.spartan_weaponry_unofficial.scythe_wooden": "Деревянная коса",

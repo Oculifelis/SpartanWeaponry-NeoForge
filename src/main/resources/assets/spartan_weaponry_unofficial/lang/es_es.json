@@ -882,7 +882,6 @@
     "subtitle.spartan_weaponry_unofficial.throwing_weapon_loyalty_return": "El arma arrojadiza vuelve"
 ,
 	
-	// 兼容性翻译键 - 用于支持旧的注册名格式
 	"item.spartan_weaponry_unofficial.glaive_wooden": "Guja de madera",
 	"item.spartan_weaponry_unofficial.quarterstaff_wooden": "Bastón de madera",
 	"item.spartan_weaponry_unofficial.scythe_wooden": "Guadaña de madera",
