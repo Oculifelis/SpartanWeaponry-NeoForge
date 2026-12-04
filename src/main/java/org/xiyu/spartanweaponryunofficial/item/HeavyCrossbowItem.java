@@ -200,7 +200,7 @@ public class HeavyCrossbowItem extends CrossbowItem implements IReloadable, IHud
                             inaccuracyModifier = 12.0f * ((float) inaccuracy / stackAimTicks);
 
                         // Fire projectiles.
-                        if (!this.spawnProjectile(stack, itemBolt, itemstack, levelIn, player, flag1, inaccuracyModifier, 0.0f)) {
+                        if (!this.trySpawnProjectile(stack, itemBolt, itemstack, levelIn, player, flag1, inaccuracyModifier, 0.0f)) {
                             return false;
                         }
                         if (itemstack.getCount() > 1) {
@@ -233,7 +233,11 @@ public class HeavyCrossbowItem extends CrossbowItem implements IReloadable, IHud
         return 4.5f * bolt.getRangeMultiplier();
     }
 
-    private boolean spawnProjectile(ItemStack crossbow, BoltItem boltItem, ItemStack boltStack, Level levelIn, Player player, boolean creativeOrInfinite, float inaccuracyModifier, float projectileAngle) {
+    protected void spawnProjectile(ItemStack crossbow, BoltItem boltItem, ItemStack boltStack, Level levelIn, Player player, boolean creativeOrInfinite, float inaccuracyModifier, float projectileAngle) {
+        trySpawnProjectile(crossbow, boltItem, boltStack, levelIn, player, creativeOrInfinite, inaccuracyModifier, projectileAngle);
+    }
+
+    protected boolean trySpawnProjectile(ItemStack crossbow, BoltItem boltItem, ItemStack boltStack, Level levelIn, Player player, boolean creativeOrInfinite, float inaccuracyModifier, float projectileAngle) {
         BoltEntity bolt = boltItem.createBolt(levelIn, boltStack, player, crossbow);
 
         if (bolt == null) return false;
