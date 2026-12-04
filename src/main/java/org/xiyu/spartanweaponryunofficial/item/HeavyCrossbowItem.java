@@ -200,7 +200,9 @@ public class HeavyCrossbowItem extends CrossbowItem implements IReloadable, IHud
                             inaccuracyModifier = 12.0f * ((float) inaccuracy / stackAimTicks);
 
                         // Fire projectiles.
-                        this.spawnProjectile(stack, itemBolt, itemstack, levelIn, player, flag1, inaccuracyModifier, 0.0f);
+                        if (!this.spawnProjectile(stack, itemBolt, itemstack, levelIn, player, flag1, inaccuracyModifier, 0.0f)) {
+                            return false;
+                        }
                         if (itemstack.getCount() > 1) {
                             this.spawnProjectile(stack, itemBolt, itemstack, levelIn, player, flag1, inaccuracyModifier, -10.0f);
                             this.spawnProjectile(stack, itemBolt, itemstack, levelIn, player, flag1, inaccuracyModifier, 10.0f);
@@ -231,10 +233,10 @@ public class HeavyCrossbowItem extends CrossbowItem implements IReloadable, IHud
         return 4.5f * bolt.getRangeMultiplier();
     }
 
-    protected void spawnProjectile(ItemStack crossbow, BoltItem boltItem, ItemStack boltStack, Level levelIn, Player player, boolean creativeOrInfinite, float inaccuracyModifier, float projectileAngle) {
+    private boolean spawnProjectile(ItemStack crossbow, BoltItem boltItem, ItemStack boltStack, Level levelIn, Player player, boolean creativeOrInfinite, float inaccuracyModifier, float projectileAngle) {
         BoltEntity bolt = boltItem.createBolt(levelIn, boltStack, player, crossbow);
 
-        if (bolt == null) return;
+        if (bolt == null) return false;
 
         RegistryAccess registryAccess = levelIn.registryAccess();
         bolt.setCritArrow(true);
@@ -263,7 +265,7 @@ public class HeavyCrossbowItem extends CrossbowItem implements IReloadable, IHud
             bolt.pickup = AbstractArrow.Pickup.CREATIVE_ONLY;
         }
 
-        levelIn.addFreshEntity(bolt);
+        return levelIn.addFreshEntity(bolt);
     }
 
     @Override
