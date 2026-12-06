@@ -1215,7 +1215,7 @@
 	"subtitle.spartan_weaponry_unofficial.oil_applied": "Oil applied to weapon",
 	"subtitle.spartan_weaponry_unofficial.hammer_slams_into_ground": "Hammer slams into ground",
 
-	"config.spartan_weaponry_unofficial.title": "Spartan Weaponry (Unofficial) Client Config",
+	"config.spartan_weaponry_unofficial.title": "Spartan Weaponry Client Config",
 	"config.spartan_weaponry_unofficial.client.force_disable_uncraftable_tooltips": "Force Disable Uncraftable Tooltips",
 	"config.spartan_weaponry_unofficial.client.disable_shoulder_surfing_integration": "Disable Shoulder Surfing Integration",
 	"config.spartan_weaponry_unofficial.client.disable_new_crosshairs_crossbow": "Disable New Crossbow Crosshair",
